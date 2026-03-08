@@ -60,6 +60,10 @@ The MATLAB interactive interface with examples is available at [tinympc-matlab](
 
 The Julia interactive interface with examples is available at [tinympc-julia](https://github.com/TinyMPC/tinympc-julia). 
 
+### MuJoCo
+
+The MuJoCo-based Python interface with examples is available at [tinympc-mujoco](https://github.com/TinyMPC/tinympc-mujoco).
+
 ### Running on MCUs
 
 Numerical benchmarks against other solvers on MCUs are available [here](https://github.com/RoboticExplorationLab/mcu-solver-benchmarks).
