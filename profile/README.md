@@ -20,9 +20,11 @@ Additionally, TinyMPC provides interactive interfaces for seamless integration w
 
 ## Citing TinyMPC
 
-If you use TinyMPC in an academic work, please cite the relevant papers:
+If you use TinyMPC in your research, please cite the relevant papers.
 
-```
+### TinyMPC (ICRA 2024)
+
+```bibtex
 @inproceedings{tinympc,
       title={TinyMPC: Model-Predictive Control on Resource-Constrained Microcontrollers}, 
       author={Khai Nguyen and Sam Schoedel and Anoushka Alavilli and Brian Plancher and Zachary Manchester},
@@ -30,7 +32,10 @@ If you use TinyMPC in an academic work, please cite the relevant papers:
       year={2024},
 }
 ```
-```
+
+### Adaptive caching (IROS 2025)
+
+```bibtex
 @inproceedings{tinympc-adaptive,
       title={Robust and Efficient Embedded Convex Optimization through First-Order Adaptive Caching}, 
       author={Ishaan Mahajan and Brian Plancher},
@@ -38,7 +43,10 @@ If you use TinyMPC in an academic work, please cite the relevant papers:
       year={2025},
 }
 ```
-```
+
+### Conic-TinyMPC (ICRA 2026)
+
+```bibtex
 @inproceedings{conic-tinympc,
       title={Code Generation and Conic Constraints for Model-Predictive Control on Microcontrollers with Conic-TinyMPC}, 
       author={Ishaan Mahajan and Khai Nguyen and Sam Schoedel and Elakhya Nedumaran and Moises Mata and Brian Plancher and Zachary Manchester},
@@ -47,4 +55,6 @@ If you use TinyMPC in an academic work, please cite the relevant papers:
 }
 ```
 
-This project was conducted within the [Robotic Exploration Lab](https://roboticexplorationlab.org/), at Carnegie Mellon University.
+---
+
+TinyMPC was originally developed at Carnegie Mellon University’s [Robotic Exploration Lab (REx Lab)](https://roboticexplorationlab.org/). The [Accessible and Accelerated Robotics Lab (A²R Lab)](https://a2r-lab.org/) at Dartmouth College now maintains and develops the project.
