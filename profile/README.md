@@ -8,6 +8,13 @@ Additionally, TinyMPC provides interactive interfaces for seamless integration w
 
 [Documentation](https://tinympc.org/) · [Get started](https://tinympc.org/get-started/installation/) · [Discussions](https://github.com/orgs/TinyMPC/discussions)
 
+<p align="center">
+  <a href="https://tinympc.org/#dynamic-obstacle-avoidance">
+    <img src="media/dynamic-obstacle-avoidance.gif" width="648" alt="A Crazyflie avoiding a moving obstacle with TinyMPC, in free flight and constrained to the yz-plane" />
+  </a><br>
+  <em>Dynamic obstacle avoidance on a Crazyflie</em> · <a href="https://tinympc.org/#dynamic-obstacle-avoidance">Watch the full demo</a>
+</p>
+
 ## Repositories
 
 | Component | Repository |
@@ -51,6 +58,17 @@ If you use TinyMPC in your research, please cite the relevant papers.
       title={Code Generation and Conic Constraints for Model-Predictive Control on Microcontrollers with Conic-TinyMPC}, 
       author={Ishaan Mahajan and Khai Nguyen and Sam Schoedel and Elakhya Nedumaran and Moises Mata and Brian Plancher and Zachary Manchester},
       booktitle={IEEE International Conference on Robotics and Automation (ICRA)},
+      year={2026},
+}
+```
+
+### TinySDP (RSS 2026)
+
+```bibtex
+@inproceedings{tinysdp,
+      title={{TinySDP}: Real Time Semidefinite Optimization for Certifiable and Agile Edge Robotics},
+      author={Ishaan Mahajan and Jon Arrizabalaga and Andrea Grillo and Fausto Vega and James Anderson and Zachary Manchester and Brian Plancher},
+      booktitle={Robotics: Science and Systems (RSS)},
       year={2026},
 }
 ```
