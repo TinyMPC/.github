@@ -6,9 +6,19 @@ Implemented in pure C/C++, it carries the MIT license and can be compiled into a
 making it particularly well-suited for control and robotics applications. 
 Additionally, TinyMPC provides interactive interfaces for seamless integration with high-level languages such as Python, Julia, and Matlab.
 
-[**Visit the documentation**](https://tinympc.org) to learn how to use TinyMPC.
+[Documentation](https://tinympc.org/) · [Get started](https://tinympc.org/get-started/installation/) · [Discussions](https://github.com/orgs/TinyMPC/discussions)
 
-[**Visit our GitHub Discussions page**](https://github.com/orgs/TinyMPC/discussions) for any questions related to the solver!
+## Repositories
+
+| Component | Repository |
+| --- | --- |
+| Core solver | [TinyMPC (C++)](https://github.com/TinyMPC/TinyMPC) |
+| Language interfaces | [Python](https://github.com/TinyMPC/tinympc-python) · [MATLAB](https://github.com/TinyMPC/tinympc-matlab) · [Julia](https://github.com/TinyMPC/tinympc-julia) |
+| Hardware | [TinyMPC on Crazyflie](https://github.com/TinyMPC/tinympc-crazyflie) |
+| Simulation | [MuJoCo](https://github.com/TinyMPC/tinympc-mujoco) |
+| Benchmarks | [Microcontroller solver benchmarks](https://github.com/RoboticExplorationLab/mcu-solver-benchmarks) |
+
+## Citing TinyMPC
 
 If you use TinyMPC in an academic work, please cite the relevant papers:
 
@@ -37,38 +47,4 @@ If you use TinyMPC in an academic work, please cite the relevant papers:
 }
 ```
 
-For more information, please see the [TinyMPC website](https://tinympc.org). 
-
 This project was conducted within the [Robotic Exploration Lab](https://roboticexplorationlab.org/), at Carnegie Mellon University.
-
-## Installing
-
-### C/C++
-
-The TinyMPC C/C++ code can be found in the main [TinyMPC repository](https://github.com/TinyMPC/TinyMPC), and build instructions
-can be found in the documentation.
-
-### Python
-
-The Python interactive interface with examples is available at [tinympc-python](https://github.com/TinyMPC/tinympc-python).
-
-### MATLAB
-
-The MATLAB interactive interface with examples is available at [tinympc-matlab](https://github.com/TinyMPC/tinympc-matlab). 
-
-### Julia 
-
-The Julia interactive interface with examples is available at [tinympc-julia](https://github.com/TinyMPC/tinympc-julia). 
-
-### MuJoCo
-
-The MuJoCo-based Python interface with examples is available at [tinympc-mujoco](https://github.com/TinyMPC/tinympc-mujoco).
-
-### Running on MCUs
-
-Numerical benchmarks against other solvers on MCUs are available [here](https://github.com/RoboticExplorationLab/mcu-solver-benchmarks).
-
-### TinyMPC on the Crazyflie
-
-TinyMPC-integrated firmware on the Crazyflie nano-quadrotor is available [here](https://github.com/RoboticExplorationLab/tinympc-crazyflie-firmware).
-
