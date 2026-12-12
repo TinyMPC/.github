@@ -57,4 +57,4 @@ If you use TinyMPC in your research, please cite the relevant papers.
 
 ---
 
-TinyMPC was originally developed at Carnegie Mellon University’s [Robotic Exploration Lab (REx Lab)](https://roboticexplorationlab.org/). The [Accessible and Accelerated Robotics Lab (A²R Lab)](https://a2r-lab.org/) at Dartmouth College now maintains and develops the project.
+TinyMPC was originally developed at the [Robotic Exploration Lab (REx Lab)](https://roboticexplorationlab.org/). The [Accessible and Accelerated Robotics Lab (A²R Lab)](https://a2r-lab.org/) at Dartmouth College now maintains and develops the project.
